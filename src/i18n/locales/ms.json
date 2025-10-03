@@ -1,0 +1,70 @@
+{
+  "title": "Kalkulator Gaji Malaysia",
+  "subtitle": "Kalkulator Potongan Berkanun Lengkap 2024-2025",
+  "mode": {
+    "grossToNet": "Kasar ke Bersih (Hadapan)",
+    "netToGross": "Bersih ke Kasar (Terbalik)"
+  },
+  "input": {
+    "grossSalary": "Gaji Kasar Bulanan (RM)",
+    "desiredNet": "Gaji Bersih Yang Dikehendaki (RM)",
+    "enterAmount": "Masukkan jumlah",
+    "employeeType": "Jenis Pekerja",
+    "malaysian": "Warganegara Malaysia",
+    "pr": "Penduduk Tetap",
+    "foreign": "Pekerja Asing",
+    "age": "Umur",
+    "enterAge": "Masukkan umur",
+    "epfCategory": "Kategori KWSP",
+    "privateSector": "Sektor Swasta",
+    "statutoryBody": "Badan Berkanun",
+    "taxRelief": "Pelepasan Cukai Tahunan (RM)",
+    "taxReliefDefault": "Lalai: 9000",
+    "annualBonus": "Bonus Tahunan (RM)",
+    "optional": "Pilihan"
+  },
+  "button": {
+    "calculate": "Kira Pecahan Gaji",
+    "reset": "Set Semula Semua Data"
+  },
+  "confirmReset": "Adakah anda pasti untuk menetapkan semula semua data? Ini akan memadam semua nilai yang disimpan (umur, pelepasan cukai, dan bonus tahunan).",
+  "resetModalTitle": "Set Semula Semua Data",
+  "cancel": "Batal",
+  "confirm": "Set Semula",
+  "results": {
+    "monthlyDeductions": "Potongan Bulanan",
+    "epfEmployee": "KWSP Pekerja",
+    "socsoEmployee": "PERKESO Pekerja",
+    "eisEmployee": "SIP Pekerja",
+    "pcb": "PCB (Cukai Pendapatan)",
+    "totalDeductions": "Jumlah Potongan",
+    "employerContributions": "Sumbangan Majikan",
+    "epfEmployer": "KWSP Majikan",
+    "socsoEmployer": "PERKESO Majikan",
+    "eisEmployer": "SIP Majikan",
+    "hrdf": "HRDF (jika berkenaan)",
+    "totalEmployerCost": "Jumlah Kos Majikan",
+    "salarySummary": "Ringkasan Gaji",
+    "grossMonthlySalary": "Gaji Kasar Bulanan",
+    "netMonthlySalary": "Gaji Bersih Bulanan",
+    "annualGrossIncome": "Pendapatan Kasar Tahunan",
+    "annualNetIncome": "Pendapatan Bersih Tahunan",
+    "epfAccountAllocation": "Peruntukan Akaun KWSP (Bulanan)",
+    "akaun": {
+      "persaraan": "Akaun Persaraan",
+      "sejahtera": "Akaun Sejahtera",
+      "fleksibel": "Akaun Fleksibel"
+    }
+  },
+  "notes": {
+    "title": "Nota Penting:",
+    "socsoEisCeiling": "Siling gaji PERKESO dan SIP dinaikkan kepada RM 6,000 (berkuatkuasa Okt 2024)",
+    "foreignEpf": "Pekerja asing: Sumbangan KWSP mandatori bermula Okt 2025",
+    "epfSchedule": "KWSP menggunakan Jadual Ketiga untuk gaji ≤ RM 20,000",
+    "taxRates": "Pengiraan cukai berdasarkan kadar progresif 2024",
+    "hrdfRule": "HRDF hanya terpakai kepada syarikat dengan 10+ pekerja Malaysia"
+  },
+  "validation": {
+    "invalidSalary": "Sila masukkan jumlah gaji yang sah"
+  }
+}

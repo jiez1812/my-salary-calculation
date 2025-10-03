@@ -1,0 +1,70 @@
+{
+  "title": "மலேசிய சம்பள கணக்கீட்டாளர்",
+  "subtitle": "2024-2025 முழுமையான சட்டரீதியான பிடித்தம் கணக்கீட்டாளர்",
+  "mode": {
+    "grossToNet": "மொத்தம் முதல் நிகர (முன்னோக்கு)",
+    "netToGross": "நிகர முதல் மொத்தம் (பின்னோக்கு)"
+  },
+  "input": {
+    "grossSalary": "மாதாந்திர மொத்த சம்பளம் (RM)",
+    "desiredNet": "விரும்பிய நிகர சம்பளம் (RM)",
+    "enterAmount": "தொகையை உள்ளிடவும்",
+    "employeeType": "பணியாளர் வகை",
+    "malaysian": "மலேசிய குடிமகன்",
+    "pr": "நிரந்தர குடியிருப்பாளர்",
+    "foreign": "வெளிநாட்டு தொழிலாளி",
+    "age": "வயது",
+    "enterAge": "வயதை உள்ளிடவும்",
+    "epfCategory": "EPF வகை",
+    "privateSector": "தனியார் துறை",
+    "statutoryBody": "சட்டப்பூர்வ அமைப்பு",
+    "taxRelief": "வருடாந்திர வரி விலக்கு (RM)",
+    "taxReliefDefault": "இயல்புநிலை: 9000",
+    "annualBonus": "வருடாந்திர போனஸ் (RM)",
+    "optional": "விருப்பமானது"
+  },
+  "button": {
+    "calculate": "சம்பள பிரிவினை கணக்கிடவும்",
+    "reset": "அனைத்து தரவையும் மீட்டமைக்கவும்"
+  },
+  "confirmReset": "நீங்கள் அனைத்து தரவையும் மீட்டமைக்க விரும்புகிறீர்களா? இது சேமிக்கப்பட்ட அனைத்து மதிப்புகளையும் (வயது, வரி விலக்கு மற்றும் வருடாந்திர போனஸ்) அழிக்கும்.",
+  "resetModalTitle": "அனைத்து தரவையும் மீட்டமைக்கவும்",
+  "cancel": "ரத்து செய்",
+  "confirm": "மீட்டமை",
+  "results": {
+    "monthlyDeductions": "மாதாந்திர பிடித்தங்கள்",
+    "epfEmployee": "EPF பணியாளர்",
+    "socsoEmployee": "SOCSO பணியாளர்",
+    "eisEmployee": "EIS பணியாளர்",
+    "pcb": "PCB (வருமான வரி)",
+    "totalDeductions": "மொத்த பிடித்தங்கள்",
+    "employerContributions": "முதலாளி பங்களிப்புகள்",
+    "epfEmployer": "EPF முதலாளி",
+    "socsoEmployer": "SOCSO முதலாளி",
+    "eisEmployer": "EIS முதலாளி",
+    "hrdf": "HRDF (பொருந்தினால்)",
+    "totalEmployerCost": "மொத்த முதலாளி செலவு",
+    "salarySummary": "சம்பள சுருக்கம்",
+    "grossMonthlySalary": "மாதாந்திர மொத்த சம்பளம்",
+    "netMonthlySalary": "மாதாந்திர நிகர சம்பளம்",
+    "annualGrossIncome": "வருடாந்திர மொத்த வருமானம்",
+    "annualNetIncome": "வருடாந்திர நிகர வருமானம்",
+    "epfAccountAllocation": "EPF கணக்கு ஒதுக்கீடு (மாதாந்திர)",
+    "akaun": {
+      "persaraan": "Akaun Persaraan",
+      "sejahtera": "Akaun Sejahtera",
+      "fleksibel": "Akaun Fleksibel"
+    }
+  },
+  "notes": {
+    "title": "முக்கிய குறிப்புகள்:",
+    "socsoEisCeiling": "SOCSO மற்றும் EIS சம்பள உச்சவரம்பு RM 6,000 ஆக அதிகரிக்கப்பட்டது (அக்டோபர் 2024 முதல் நடைமுறையில்)",
+    "foreignEpf": "வெளிநாட்டு தொழிலாளர்கள்: கட்டாய EPF பங்களிப்புகள் அக்டோபர் 2025 முதல் தொடங்கும்",
+    "epfSchedule": "EPF மூன்றாவது அட்டவணையைப் பயன்படுத்துகிறது சம்பளம் ≤ RM 20,000",
+    "taxRates": "வரி கணக்கீடுகள் 2024 முற்போக்கு விகிதங்களை அடிப்படையாகக் கொண்டவை",
+    "hrdfRule": "HRDF 10+ மலேசிய பணியாளர்களைக் கொண்ட நிறுவனங்களுக்கு மட்டுமே பொருந்தும்"
+  },
+  "validation": {
+    "invalidSalary": "செல்லுபடியாகும் சம்பளத் தொகையை உள்ளிடவும்"
+  }
+}

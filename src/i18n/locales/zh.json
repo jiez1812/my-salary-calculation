@@ -1,0 +1,70 @@
+{
+  "title": "马来西亚薪资计算器",
+  "subtitle": "2024-2025完整法定扣除额计算器",
+  "mode": {
+    "grossToNet": "总薪资到净薪资（正向）",
+    "netToGross": "净薪资到总薪资（反向）"
+  },
+  "input": {
+    "grossSalary": "月总薪资（RM）",
+    "desiredNet": "期望净薪资（RM）",
+    "enterAmount": "输入金额",
+    "employeeType": "员工类型",
+    "malaysian": "马来西亚公民",
+    "pr": "永久居民",
+    "foreign": "外籍员工",
+    "age": "年龄",
+    "enterAge": "输入年龄",
+    "epfCategory": "公积金类别",
+    "privateSector": "私人企业",
+    "statutoryBody": "法定机构",
+    "taxRelief": "年度税务减免（RM）",
+    "taxReliefDefault": "默认值：9000",
+    "annualBonus": "年度奖金（RM）",
+    "optional": "可选"
+  },
+  "button": {
+    "calculate": "计算薪资明细",
+    "reset": "重置所有数据"
+  },
+  "confirmReset": "您确定要重置所有数据吗？这将清除所有保存的值（年龄、税务减免和年度奖金）。",
+  "resetModalTitle": "重置所有数据",
+  "cancel": "取消",
+  "confirm": "重置",
+  "results": {
+    "monthlyDeductions": "月度扣除额",
+    "epfEmployee": "雇员公积金",
+    "socsoEmployee": "雇员社险",
+    "eisEmployee": "雇员就业保险",
+    "pcb": "PCB（所得税）",
+    "totalDeductions": "总扣除额",
+    "employerContributions": "雇主缴纳",
+    "epfEmployer": "雇主公积金",
+    "socsoEmployer": "雇主社险",
+    "eisEmployer": "雇主就业保险",
+    "hrdf": "人力资源发展基金（如适用）",
+    "totalEmployerCost": "雇主总成本",
+    "salarySummary": "薪资摘要",
+    "grossMonthlySalary": "月总薪资",
+    "netMonthlySalary": "月净薪资",
+    "annualGrossIncome": "年总收入",
+    "annualNetIncome": "年净收入",
+    "epfAccountAllocation": "公积金账户分配（每月）",
+    "akaun": {
+      "persaraan": "退休账户",
+      "sejahtera": "福祉账户",
+      "fleksibel": "灵活账户"
+    }
+  },
+  "notes": {
+    "title": "重要说明：",
+    "socsoEisCeiling": "社险和就业保险薪资上限提高至RM 6,000（2024年10月生效）",
+    "foreignEpf": "外籍员工：强制公积金缴纳自2025年10月开始",
+    "epfSchedule": "公积金对薪资≤RM 20,000使用第三附表",
+    "taxRates": "税务计算基于2024年累进税率",
+    "hrdfRule": "人力资源发展基金仅适用于拥有10名以上马来西亚员工的公司"
+  },
+  "validation": {
+    "invalidSalary": "请输入有效的薪资金额"
+  }
+}

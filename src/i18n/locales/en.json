@@ -1,0 +1,70 @@
+{
+  "title": "Malaysia Salary Calculator",
+  "subtitle": "2024-2025 Complete Statutory Deductions Calculator",
+  "mode": {
+    "grossToNet": "Gross to Net (Forward)",
+    "netToGross": "Net to Gross (Reverse)"
+  },
+  "input": {
+    "grossSalary": "Monthly Gross Salary (RM)",
+    "desiredNet": "Desired Net Salary (RM)",
+    "enterAmount": "Enter amount",
+    "employeeType": "Employee Type",
+    "malaysian": "Malaysian Citizen",
+    "pr": "Permanent Resident",
+    "foreign": "Foreign Worker",
+    "age": "Age",
+    "enterAge": "Enter age",
+    "epfCategory": "EPF Category",
+    "privateSector": "Private Sector",
+    "statutoryBody": "Statutory Body",
+    "taxRelief": "Annual Tax Relief (RM)",
+    "taxReliefDefault": "Default: 9000",
+    "annualBonus": "Annual Bonus (RM)",
+    "optional": "Optional"
+  },
+  "button": {
+    "calculate": "Calculate Salary Breakdown",
+    "reset": "Reset All Data"
+  },
+  "confirmReset": "Are you sure you want to reset all data? This will clear all saved values (age, tax relief, and annual bonus).",
+  "resetModalTitle": "Reset All Data",
+  "cancel": "Cancel",
+  "confirm": "Reset",
+  "results": {
+    "monthlyDeductions": "Monthly Deductions",
+    "epfEmployee": "EPF Employee",
+    "socsoEmployee": "SOCSO Employee",
+    "eisEmployee": "EIS Employee",
+    "pcb": "PCB (Income Tax)",
+    "totalDeductions": "Total Deductions",
+    "employerContributions": "Employer Contributions",
+    "epfEmployer": "EPF Employer",
+    "socsoEmployer": "SOCSO Employer",
+    "eisEmployer": "EIS Employer",
+    "hrdf": "HRDF (if applicable)",
+    "totalEmployerCost": "Total Employer Cost",
+    "salarySummary": "Salary Summary",
+    "grossMonthlySalary": "Gross Monthly Salary",
+    "netMonthlySalary": "Net Monthly Salary",
+    "annualGrossIncome": "Annual Gross Income",
+    "annualNetIncome": "Annual Net Income",
+    "epfAccountAllocation": "EPF Account Allocation (Monthly)",
+    "akaun": {
+      "persaraan": "Akaun Persaraan",
+      "sejahtera": "Akaun Sejahtera",
+      "fleksibel": "Akaun Fleksibel"
+    }
+  },
+  "notes": {
+    "title": "Important Notes:",
+    "socsoEisCeiling": "SOCSO and EIS salary ceiling increased to RM 6,000 (effective Oct 2024)",
+    "foreignEpf": "Foreign workers: Mandatory EPF contributions start Oct 2025",
+    "epfSchedule": "EPF uses Third Schedule for salaries ≤ RM 20,000",
+    "taxRates": "Tax calculations based on 2024 progressive rates",
+    "hrdfRule": "HRDF applies only to companies with 10+ Malaysian employees"
+  },
+  "validation": {
+    "invalidSalary": "Please enter a valid salary amount"
+  }
+}

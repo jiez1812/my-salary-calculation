@@ -1,0 +1,128 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100000;
+  padding: 20px;
+}
+
+.modal {
+  background: rgba(255, 255, 255, 0.95);
+  border: 2px solid rgba(44, 122, 103, 0.3);
+  border-radius: 16px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  overflow: hidden;
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+[data-theme="dark"] .modal {
+  background: rgba(26, 31, 38, 0.95);
+  border-color: rgba(77, 182, 172, 0.3);
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  padding: 24px 24px 16px;
+  border-bottom: 1px solid rgba(44, 122, 103, 0.2);
+}
+
+[data-theme="dark"] .header {
+  border-bottom-color: rgba(77, 182, 172, 0.2);
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.body {
+  padding: 24px;
+}
+
+.message {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.footer {
+  padding: 16px 24px 24px;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.cancelBtn,
+.confirmBtn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid;
+}
+
+.cancelBtn {
+  background: transparent;
+  border-color: rgba(44, 122, 103, 0.3);
+  color: var(--color-text);
+}
+
+.cancelBtn:hover {
+  background: rgba(44, 122, 103, 0.1);
+  border-color: var(--color-secondary);
+}
+
+[data-theme="dark"] .cancelBtn {
+  border-color: rgba(77, 182, 172, 0.3);
+}
+
+[data-theme="dark"] .cancelBtn:hover {
+  background: rgba(77, 182, 172, 0.1);
+}
+
+.confirmBtn {
+  background: #ef4444;
+  border-color: #dc2626;
+  color: white;
+}
+
+.confirmBtn:hover {
+  background: #dc2626;
+  border-color: #b91c1c;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+}
+
+@media (max-width: 480px) {
+  .footer {
+    flex-direction: column-reverse;
+  }
+
+  .cancelBtn,
+  .confirmBtn {
+    width: 100%;
+  }
+}

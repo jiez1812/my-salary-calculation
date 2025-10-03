@@ -1,0 +1,7 @@
+{
+  "scanPaths": ["src"],
+  "excludePaths": ["node_modules", "dist", "build", ".next", "Test", "Document"],
+  "fileExtensions": [".ts", ".tsx", ".js", ".jsx"],
+  "outputPath": "Document/SECURITY_REPORT.md",
+  "customRules": []
+}
