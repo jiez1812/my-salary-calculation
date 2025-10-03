@@ -12,8 +12,8 @@ export const validateSalary = (value: unknown): ValidationResult => {
     return { isValid: false, error: 'Please enter a valid number' };
   }
 
-  if (salary <= SALARY_CONSTANTS.MIN_SALARY) {
-    return { isValid: false, error: 'Salary must be greater than 0' };
+  if (salary < SALARY_CONSTANTS.MIN_SALARY) {
+    return { isValid: false, error: `Salary must be at least RM ${SALARY_CONSTANTS.MIN_SALARY}` };
   }
 
   if (salary > SALARY_CONSTANTS.MAX_SALARY) {
@@ -31,6 +31,10 @@ export const validateAge = (value: unknown): ValidationResult => {
 
   if (isNaN(age)) {
     return { isValid: false, error: 'Please enter a valid age' };
+  }
+
+  if (!Number.isInteger(age)) {
+    return { isValid: false, error: 'Age must be a whole number' };
   }
 
   if (age < SALARY_CONSTANTS.MIN_AGE || age > SALARY_CONSTANTS.MAX_AGE) {
