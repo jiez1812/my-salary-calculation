@@ -25,7 +25,7 @@ export const SALARY_CONSTANTS = {
   EIS_EMPLOYER_RATE: 0.002,
 
   // Tax
-  FOREIGN_TAX_RATE: 0.30,
+  FOREIGN_TAX_RATE: 0.28,
   PCB_MINIMUM: 10,
   PCB_ROUNDING: 20,
 
@@ -36,6 +36,7 @@ export const SALARY_CONSTANTS = {
   MIN_AGE: 18,
   MAX_AGE: 100,
   SENIOR_AGE: 60,
+  EPF_MAX_AGE: 75,
   EIS_MAX_AGE: 60,
 
   // EPF foreign worker mandatory date

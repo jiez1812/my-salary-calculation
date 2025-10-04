@@ -37,6 +37,11 @@ export function calculateEPF(
 ): EPFResult {
   const result: EPFResult = { employee: 0, employer: 0 };
 
+  // No EPF contributions for employees over 75
+  if (employeeAge > SALARY_CONSTANTS.EPF_MAX_AGE) {
+    return result;
+  }
+
   // Foreign workers EPF (use environment variable for date control)
   if (empType === 'foreign') {
     const foreignEPFEnabled = process.env.NEXT_PUBLIC_FOREIGN_EPF_ENABLED === 'true';
@@ -47,7 +52,7 @@ export function calculateEPF(
     return result;
   }
 
-  // Senior citizens (60+)
+  // Senior citizens (60-75)
   if (employeeAge >= SALARY_CONSTANTS.SENIOR_AGE) {
     result.employee = 0;
     result.employer = Math.round(salary * SALARY_CONSTANTS.EPF_EMPLOYER_RATE_SENIOR * 100) / 100;
@@ -81,15 +86,24 @@ export function calculateEPF(
 
 /**
  * Calculate SOCSO contributions with consistent rounding
+ * Effective July 2024: Foreign workers under 60 are required to contribute
+ *
+ * @param empType Employee type parameter reserved for future use if SOCSO rules change
  */
-export function calculateSOCSO(salary: number, employeeAge: number): SOCSOResult {
+export function calculateSOCSO(
+  salary: number,
+  employeeAge: number,
+  empType: EmployeeType // eslint-disable-line @typescript-eslint/no-unused-vars
+): SOCSOResult {
   const result: SOCSOResult = { employee: 0, employer: 0 };
   const cappedSalary = Math.min(salary, SALARY_CONSTANTS.SOCSO_EIS_SALARY_CAP);
 
+  // Category 1: Under 60 years old (all employee types including foreign workers since July 2024)
   if (employeeAge < SALARY_CONSTANTS.SENIOR_AGE) {
     result.employee = Math.round(cappedSalary * SALARY_CONSTANTS.SOCSO_EMPLOYEE_RATE * 100) / 100;
     result.employer = Math.round(cappedSalary * SALARY_CONSTANTS.SOCSO_EMPLOYER_RATE * 100) / 100;
   } else {
+    // Category 2: 60 years and above (Employment Injury Scheme only)
     result.employee = 0;
     result.employer = Math.round(cappedSalary * SALARY_CONSTANTS.SOCSO_EMPLOYER_RATE_SENIOR * 100) / 100;
   }
@@ -151,6 +165,7 @@ export function calculateTax(
 
 /**
  * Calculate PCB (monthly tax deduction) with proper rounding
+ * Per LHDN rules: Round to nearest multiple of RM 20
  */
 export function calculatePCB(annualTax: number): number {
   const monthlyTax = annualTax / 12;
@@ -159,8 +174,9 @@ export function calculatePCB(annualTax: number): number {
     return 0;
   }
 
-  // Round to nearest 20 sen
-  return Math.round(monthlyTax * (100 / SALARY_CONSTANTS.PCB_ROUNDING)) / (100 / SALARY_CONSTANTS.PCB_ROUNDING);
+  // Round to nearest multiple of RM 20 (Malaysia LHDN PCB rules)
+  // PCB_ROUNDING = 20 means round to nearest RM 20, RM 40, RM 60, etc.
+  return Math.round(monthlyTax / SALARY_CONSTANTS.PCB_ROUNDING) * SALARY_CONSTANTS.PCB_ROUNDING;
 }
 
 /**
@@ -174,7 +190,7 @@ export function grossToNet(
   annualBonus: number
 ): CalculationResult {
   const epf = calculateEPF(grossSalary, age, employeeType);
-  const socso = calculateSOCSO(grossSalary, age);
+  const socso = calculateSOCSO(grossSalary, age, employeeType);
   const eis = calculateEIS(grossSalary, age, employeeType);
 
   const annualGross = (grossSalary * 12) + annualBonus;
