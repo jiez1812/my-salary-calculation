@@ -2,6 +2,23 @@
 
 A comprehensive salary calculator for Malaysian employees that computes gross-to-net and net-to-gross salary conversions with full statutory deductions including EPF, SOCSO, EIS, and PCB (income tax).
 
+## Screenshots
+
+### Main Calculator Interface
+![Calculator Interface](doc_img/calculator-interface.png)
+
+### Calculation Results
+![Calculation Results](doc_img/calculation-results.png)
+
+### Net to Gross Mode
+![Net to Gross Mode](doc_img/net-to-gross-mode.png)
+
+### Dark Theme Support
+![Dark Theme](doc_img/dark-theme.png)
+
+### Mobile Responsive Design
+![Mobile View](doc_img/mobile-view.png)
+
 ## Features
 
 - **Bidirectional Calculation**
