@@ -7,6 +7,7 @@ import LanguageSelector from './LanguageSelector';
 import ThemeToggle from './ThemeToggle';
 import MobileMenu from './MobileMenu';
 import ConfirmModal from './ConfirmModal';
+import BuyMeCoffee from './BuyMeCoffee';
 import styles from './SalaryCalculator.module.css';
 import {
   grossToNet,
@@ -421,6 +422,8 @@ export default function SalaryCalculator() {
         onConfirm={handleResetConfirm}
         onCancel={handleResetCancel}
       />
+
+      <BuyMeCoffee />
     </div>
   );
 }

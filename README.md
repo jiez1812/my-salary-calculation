@@ -206,6 +206,12 @@ This project is private and not licensed for public use.
 
 For issues or questions, please create an issue in the repository.
 
+## Support This Project
+
+If you find this calculator helpful, consider buying me a coffee!
+
+<a href="https://www.buymeacoffee.com/jieztee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ---
 
 **Last Updated**: January 2025
