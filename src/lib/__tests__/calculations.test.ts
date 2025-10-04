@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect } from 'vitest';
 import {
   calculateEPF,
   calculateSOCSO,
@@ -7,9 +7,7 @@ import {
   calculatePCB,
   grossToNet,
   netToGross,
-  type EPFResult,
-  type SOCSOResult,
-  type EISResult
+  type EmployeeType
 } from '../calculations';
 
 describe('calculateEPF', () => {
@@ -215,12 +213,7 @@ describe('calculateEIS', () => {
 describe('calculateTax', () => {
   describe('Malaysian residents - tax brackets', () => {
     it('should return 0 tax for chargeable income RM 5,000 and below', () => {
-      const annualIncome = 60000; // RM 5,000/month
-      const annualEPF = 6600; // 11% of 60,000
-      const relief = 9000;
-
-      // Chargeable: 60000 - 4000 (EPF relief cap) - 9000 = 47,000
-      // This is > 5000, but let's test exact boundary
+      // Test exact boundary: chargeable income of 5000 should have 0 tax
       const tax = calculateTax(5000, 0, 0, 'malaysian');
       expect(tax).toBe(0);
     });
@@ -234,10 +227,9 @@ describe('calculateTax', () => {
     });
 
     it('should calculate tax at bracket boundary RM 20,000', () => {
-      const annualIncome = 29000; // Will result in chargeable ~20,000
-      const tax = calculateTax(29000, 0, 0, 'malaysian');
-      // Chargeable: 29,000
+      // Chargeable income of 29,000
       // Tax: base 150 + (29,000 - 20,000) * 0.03 = 150 + 270 = 420
+      const tax = calculateTax(29000, 0, 0, 'malaysian');
       expect(tax).toBe(420);
     });
 

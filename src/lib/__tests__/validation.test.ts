@@ -5,8 +5,7 @@ import {
   validateTaxRelief,
   validateAnnualBonus,
   safeGetLocalStorage,
-  safeSetLocalStorage,
-  type ValidationResult
+  safeSetLocalStorage
 } from '../validation';
 
 describe('validateSalary', () => {
