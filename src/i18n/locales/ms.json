@@ -66,5 +66,8 @@
   },
   "validation": {
     "invalidSalary": "Sila masukkan jumlah gaji yang sah"
+  },
+  "support": {
+    "message": "Suka kalkulator ini? Sokong projek ini dan bantu kekalkan ia percuma!"
   }
 }

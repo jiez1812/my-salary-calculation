@@ -1,9 +1,12 @@
 'use client';
 
 import { useEffect } from 'react';
+import { useTranslations } from 'next-intl';
 import styles from './BuyMeCoffee.module.css';
 
 export default function BuyMeCoffee() {
+  const t = useTranslations();
+
   useEffect(() => {
     // Load the Buy Me a Coffee script
     const script = document.createElement('script');
@@ -33,7 +36,7 @@ export default function BuyMeCoffee() {
     <div className={styles.bmcWrapper}>
       <div className={styles.bmcContent}>
         <p className={styles.bmcText}>
-          Enjoying this calculator? Support this project and help keep it free!
+          {t('support.message')}
         </p>
         <a
           href="https://www.buymeacoffee.com/jieztee"

@@ -66,5 +66,8 @@
   },
   "validation": {
     "invalidSalary": "Please enter a valid salary amount"
+  },
+  "support": {
+    "message": "Enjoying this calculator? Support this project and help keep it free!"
   }
 }

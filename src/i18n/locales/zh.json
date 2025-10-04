@@ -66,5 +66,8 @@
   },
   "validation": {
     "invalidSalary": "请输入有效的薪资金额"
+  },
+  "support": {
+    "message": "喜欢这个计算器吗？支持这个项目，帮助保持它免费！"
   }
 }
